@@ -6,7 +6,7 @@ tags: [practice, variable-practice, motor-learning, transfer, training-plan]
 description: Why variable practice beats blocked repetition for retention and transfer, the stressors that carry range swings to the course, and a four-block template for a session that actually pays off.
 ---
 
-Some days it feels great to just focus on one club and hit balls. Or those rare sessions where every club, and near every swing, feels just right. But if we really want the results of practice sessions to show up on the course, there are better approaches. We need to add variability and transference (transfer is what brings your driving range swing to the golf course).
+Some days it feels great to just focus on one club and hit balls. Or those rare sessions where every club, and near every swing, feels just right. But if we really want the results of practice sessions to show up on the course, there are better approaches. We need to add variability and transferability (transfer is what brings your driving range swing to the golf course).
 
 If you are guilty of spending too much time repeating shots (chipping a full tube of balls to the same pin, half a dozen putts on the same line, half the bucket on one club), experiment with experimentation. As [Rob Gray](https://perceptionaction.com/) writes in How We Learn to Move, "variability, not repeatability or repetition, rules the day in skilled performance." So break out of the comfortable mold of hitting to one target.
 
@@ -31,7 +31,7 @@ Variable practice â€” sometimes called random practice or interleaved practice â
 Variable practice is important with all sports, but considering how many variables there are with each shot on the golf course (i.e., distance, lie, weather, hazards, target), it should be easy to add variety to your practice.
 
 
-## Transference
+## Transfer Practice
 A transfer block is used to ensure that our practice shows up when we play. Many golfers will hit great shots at the range and are frustrated to see that their same old swing shows up on the course. The best way to stay in front of this is to practice your full shot routine with every single shot. In __Jack Nicklaus' Playing Lessons__ (Nicklaus, Bowden) he wrote, "I never hit a shot, not even in practice, without having a very sharp, in-focus picture of it in my head." So not only was he practicing his swing, he was practicing visualization with every shot. That is much more similar to what you do on the course. This may be too much for a block, but going through your full shot routine is reinforcing that habit and can only help.
 
 Part of the difference between practice and play is the perception of consequences with each shot. Practice, a mishit doesn't cost us anything. A mishit on the course however can send us spiraling. So, let's add consequences, and/or stressors, to our practice to replicate actual play.
